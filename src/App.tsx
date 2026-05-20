@@ -348,7 +348,7 @@ export default function App() {
       </section>
 
       {/* About Section */}
-      <section id="vorteile" className="section-padding bg-white">
+      <section id="ueber-uns" className="section-padding bg-white">
         <div className="container-custom">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
             <motion.div
